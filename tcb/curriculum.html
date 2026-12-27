@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="assets/img/rmc-icon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10-Day Schedule & Curriculum · ICSSR-RMC · Shri Baldev P.G. College, Varanasi</title>
+  <meta name="description" content="Interactive 10-day, 30-session curriculum, hands-on software labs, Varanasi fieldwork, and 100-mark evaluation rubric.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@700;800&family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>try{var t=localStorage.getItem("rmc-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <!-- Sticky Oxford Blue Navbar -->
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/img/rmc-icon.svg" alt="">ICSSR-RMC 2026–27</a>
+      <div class="links" id="links">
+        <span class="hl" id="hl" aria-hidden="true"></span>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="curriculum.html">Schedule</a>
+        <a href="experts.html">Experts</a>
+        <a href="guidelines.html">Guidelines</a>
+        <a href="submission.html">Submission</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="tgl" id="tgl" type="button" aria-label="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 14.5A9 9 0 0 1 9.5 3a9 9 0 1 0 11.5 11.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+        <span id="tglt">Dark</span>
+      </button>
+    </div>
+    <div class="prog" id="prog"></div>
+  </nav>
+
+  <main>
+
+  <header class="band hero subhero">
+    <div class="wrap">
+      
+    <div class="uni in1">
+      <img class="logo" src="assets/img/college-logo.svg" alt="Shri Baldev Post Graduate College, Baragaon, Varanasi emblem">
+      <div>
+        <b>Shri Baldev Post Graduate College, Baragaon, Varanasi (U.P.)</b>
+        <span>Department of Geography · Higher Education &amp; Research Centre, Varanasi</span>
+        <span class="acc"><b class="k">ICSSR Sponsored</b> <i class="g">TCB – RMC Scheme</i> <span class="k">Ministry of Education</span> <i>10-Day National Research Methodology Course</i></span>
+      </div>
+      <img class="naac" src="assets/img/icssr-badge.svg" alt="Sponsored by ICSSR, New Delhi">
+    </div>
+
+      <div class="crumbs"><a href="index.html">Home</a> / 10-Day Curriculum &amp; Schedule</div>
+      <h1 class="in1">10-Day, 30-Session Master Programme</h1>
+      <p class="lead-p">Structured strictly in accordance with ICSSR TCB norms: 10 full working days, 30 intensive 90-minute sessions, supervised GIS/SPSS/R computer labs, Varanasi fieldwork, and formal assessments.</p>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="w1" d="M0 58 C 240 18, 480 98, 720 56 S 1200 14, 1440 52 V120 H0Z"/><path class="w2" d="M0 86 C 260 50, 500 120, 760 82 S 1220 52, 1440 78 V120 H0Z"/></svg>
+  </header>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 class="rv">Interactive Programme Timetable</h2>
+      <div class="fbar rv" data-filter-group="#schedTable tbody tr">
+        <button class="fbtn on" data-filter="all">All 30 Sessions</button>
+        <button class="fbtn" data-filter="quant">Quantitative</button>
+        <button class="fbtn" data-filter="qual">Qualitative</button>
+        <button class="fbtn" data-filter="ict">ICT &amp; GIS Labs</button>
+        <button class="fbtn" data-filter="iks">IKS</button>
+        <button class="fbtn" data-filter="lib">Library &amp; Ethics</button>
+        <button class="fbtn" data-filter="field">Fieldwork</button>
+        <button class="fbtn" data-filter="eval">Assessments</button>
+        <button class="fbtn" data-filter="d1">Day 1</button>
+        <button class="fbtn" data-filter="d2">Day 2</button>
+        <button class="fbtn" data-filter="d3">Day 3</button>
+        <button class="fbtn" data-filter="d4">Day 4</button>
+        <button class="fbtn" data-filter="d5">Day 5</button>
+        <button class="fbtn" data-filter="d6">Day 6</button>
+        <button class="fbtn" data-filter="d7">Day 7</button>
+        <button class="fbtn" data-filter="d8">Day 8</button>
+        <button class="fbtn" data-filter="d9">Day 9</button>
+        <button class="fbtn" data-filter="d10">Day 10</button>
+      </div>
+
+      <div class="scroll rv">
+        <table class="fee" id="schedTable">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Session &amp; Time</th>
+              <th>Technical Module / Hands-On Topic</th>
+              <th>Resource Person Tier</th>
+              <th>Track</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-cat="d1,inaug"><td><b>Day 1</b></td><td style="white-space:nowrap;">S1 · 10:00–11:30</td><td>Inaugural Ceremony & Keynote Address: Multidisciplinary Vision for Social & Human Geography</td><td>Chief Guest (VC / Former Chancellor)</td><td><span class="pill">Inaugural</span></td></tr>
+<tr data-cat="d1,qual"><td><b>Day 1</b></td><td style="white-space:nowrap;">S2 · 12:00–13:30</td><td>Epistemology, Philosophy of Social Science Research & Paradigm Shifts in Human Geography</td><td>Outside-State Expert 1</td><td><span class="pill">Conceptual</span></td></tr>
+<tr data-cat="d1,eval"><td><b>Day 1</b></td><td style="white-space:nowrap;">S3 · 14:30–16:00</td><td>Pre-Course Competency Baseline Test, Scholar Introduction & Problem Framing Clinic</td><td>Course Director & Local Expert 1</td><td><span class="pill">Assessment</span></td></tr>
+<tr data-cat="d2,iks"><td><b>Day 2</b></td><td style="white-space:nowrap;">S4 · 09:30–11:00</td><td>Indian Knowledge Systems (IKS): Indigenous Perspectives on Climate Resilience & Sustainability</td><td>IKS Specialist (Outside-State 2)</td><td><span class="pill">IKS Module</span></td></tr>
+<tr data-cat="d2,lib"><td><b>Day 2</b></td><td style="white-space:nowrap;">S5 · 11:30–13:00</td><td>Systematic Literature Review, Research Gap Matrix & Conceptual Model Construction</td><td>Doctoral Expert (Within-State 1)</td><td><span class="pill">Research Design</span></td></tr>
+<tr data-cat="d2,lib"><td><b>Day 2</b></td><td style="white-space:nowrap;">S6 · 14:00–15:30</td><td>Hands-On Lab: Shodhganga, Scopus/WoS Search Strategies & Zotero Reference Manager</td><td>Library & E-Resources Expert (Local 2)</td><td><span class="pill">Library Lab</span></td></tr>
+<tr data-cat="d3,quant"><td><b>Day 3</b></td><td style="white-space:nowrap;">S7 · 09:30–11:00</td><td>Research Design, Variables, Scales of Measurement & Hypothesis Architecture</td><td>Outside-State Expert 3</td><td><span class="pill">Quantitative</span></td></tr>
+<tr data-cat="d3,quant"><td><b>Day 3</b></td><td style="white-space:nowrap;">S8 · 11:30–13:00</td><td>Probability & Non-Probability Sampling, Sample Size Estimation & Power Analysis</td><td>Within-State Expert 2</td><td><span class="pill">Quantitative</span></td></tr>
+<tr data-cat="d3,ict"><td><b>Day 3</b></td><td style="white-space:nowrap;">S9 · 14:00–15:30</td><td>Hands-On Lab: Digital Questionnaire Design & Offline Mobile Surveys via KoboToolbox</td><td>Software / ICT Expert (Local 3)</td><td><span class="pill">ICT Lab</span></td></tr>
+<tr data-cat="d4,quant"><td><b>Day 4</b></td><td style="white-space:nowrap;">S10 · 09:30–11:00</td><td>Data Cleaning, Normality Testing, Reliability (Cronbach's Alpha) & Exploratory Analysis</td><td>Within-State Expert 3</td><td><span class="pill">Quantitative</span></td></tr>
+<tr data-cat="d4,quant"><td><b>Day 4</b></td><td style="white-space:nowrap;">S11 · 11:30–13:00</td><td>Parametric & Non-Parametric Inference (t-test, ANOVA, Chi-Square, Mann-Whitney, Kruskal-Wallis)</td><td>Outside-State Expert 4</td><td><span class="pill">Quantitative</span></td></tr>
+<tr data-cat="d4,ict"><td><b>Day 4</b></td><td style="white-space:nowrap;">S12 · 14:00–15:30</td><td>Hands-On Lab: Executing Statistical Tests & Interpreting Outputs in SPSS / Jamovi</td><td>Software Expert (Local 3)</td><td><span class="pill">Software Lab</span></td></tr>
+<tr data-cat="d5,quant"><td><b>Day 5</b></td><td style="white-space:nowrap;">S13 · 09:30–11:00</td><td>Correlation, Multiple Linear & Logistic Regression for Human Resource & Regional Growth</td><td>Outside-State Expert 4</td><td><span class="pill">Quantitative</span></td></tr>
+<tr data-cat="d5,quant"><td><b>Day 5</b></td><td style="white-space:nowrap;">S14 · 11:30–13:00</td><td>Multivariate Analysis: Principal Component Analysis (PCA), Factor Analysis & Composite Indices</td><td>Outside-State Expert 5</td><td><span class="pill">Quantitative</span></td></tr>
+<tr data-cat="d5,ict"><td><b>Day 5</b></td><td style="white-space:nowrap;">S15 · 14:00–15:30</td><td>Hands-On Lab: R & RStudio for Reproducible Social Science Analytics & ggplot2 Visualisation</td><td>Software Expert (Within-State 4)</td><td><span class="pill">Software Lab</span></td></tr>
+<tr data-cat="d6,qual"><td><b>Day 6</b></td><td style="white-space:nowrap;">S16 · 09:30–11:00</td><td>Qualitative Traditions: Ethnography, Phenomenology, Case Study & Narrative Geography</td><td>Outside-State Expert 5</td><td><span class="pill">Qualitative</span></td></tr>
+<tr data-cat="d6,qual"><td><b>Day 6</b></td><td style="white-space:nowrap;">S17 · 11:30–13:00</td><td>Participatory Rural Appraisal (PRA), Focus Group Discussions & Semi-Structured Interviews</td><td>Within-State Expert 5</td><td><span class="pill">Qualitative</span></td></tr>
+<tr data-cat="d6,ict"><td><b>Day 6</b></td><td style="white-space:nowrap;">S18 · 14:00–15:30</td><td>Hands-On Lab: Qualitative Coding, Thematic Networks & Mixed-Methods Triangulation (NVivo / Taguette)</td><td>Qualitative & Software Expert (Local 4)</td><td><span class="pill">Qualitative Lab</span></td></tr>
+<tr data-cat="d7,ict"><td><b>Day 7</b></td><td style="white-space:nowrap;">S19 · 09:30–11:00</td><td>Geospatial ICT in Regional Development: GIS Foundations, Projections & Spatial Data Models</td><td>Outside-State Expert 6 / GIS Lead</td><td><span class="pill">ICT / GIS</span></td></tr>
+<tr data-cat="d7,ict"><td><b>Day 7</b></td><td style="white-space:nowrap;">S20 · 11:30–13:00</td><td>Remote Sensing Indicators for Climate Resilience (LULC, NDVI, Heat & Flood Vulnerability)</td><td>GIS & Climate Expert (Within-State 4)</td><td><span class="pill">ICT / GIS</span></td></tr>
+<tr data-cat="d7,ict"><td><b>Day 7</b></td><td style="white-space:nowrap;">S21 · 14:00–15:30</td><td>Hands-On Lab: Choropleth Regional Mapping, Buffering & Publication Map Layouts in QGIS</td><td>GIS Software Expert (Local 5)</td><td><span class="pill">GIS Lab</span></td></tr>
+<tr data-cat="d8,field"><td><b>Day 8</b></td><td style="white-space:nowrap;">S22 · 08:30–12:30</td><td>Supervised Fieldwork I: Primary Household Survey, GPS Tagging & PRA in Baragaon–Varanasi</td><td>Course Director & Field Mentors</td><td><span class="pill">Fieldwork</span></td></tr>
+<tr data-cat="d8,field"><td><b>Day 8</b></td><td style="white-space:nowrap;">S23 · 13:30–15:00</td><td>Supervised Fieldwork II: Climate Resilience Transect Walk & Community Stakeholder Interviews</td><td>Field Mentors & Local Experts</td><td><span class="pill">Fieldwork</span></td></tr>
+<tr data-cat="d8,ict"><td><b>Day 8</b></td><td style="white-space:nowrap;">S24 · 15:15–16:45</td><td>Field Data Entry, GPS Coordinate Import into QGIS & Preliminary Tabulation Workshop</td><td>ICT & Field Team</td><td><span class="pill">Field Lab</span></td></tr>
+<tr data-cat="d9,lib"><td><b>Day 9</b></td><td style="white-space:nowrap;">S25 · 09:30–11:00</td><td>Doctoral Thesis Architecture, Grant Proposal Writing & High-Impact Journal Publishing</td><td>Doctoral Expert (Within-State 1)</td><td><span class="pill">Doctoral</span></td></tr>
+<tr data-cat="d9,lib"><td><b>Day 9</b></td><td style="white-space:nowrap;">S26 · 11:30–13:00</td><td>Research Ethics, UGC Anti-Plagiarism Regulations, Predatory Journals & Responsible AI Use</td><td>Library & Ethics Expert (Local 2)</td><td><span class="pill">Ethics & Library</span></td></tr>
+<tr data-cat="d9,eval"><td><b>Day 9</b></td><td style="white-space:nowrap;">S27 · 14:00–15:30</td><td>Mentored Research Clinic: One-on-One Refinement of Individual Scholars' Methodology Blueprints</td><td>Expert Panel</td><td><span class="pill">Mentorship</span></td></tr>
+<tr data-cat="d10,eval"><td><b>Day 10</b></td><td style="white-space:nowrap;">S28 · 09:30–11:00</td><td>Participant Group Presentations: Fieldwork Findings & Mixed-Methods Synthesis</td><td>Evaluation Jury</td><td><span class="pill">Assessment</span></td></tr>
+<tr data-cat="d10,eval"><td><b>Day 10</b></td><td style="white-space:nowrap;">S29 · 11:30–13:00</td><td>Post-Course Objective Competency Test, Course Feedback & Outcome Assessment</td><td>Course Director & ICSSR Observer</td><td><span class="pill">Assessment</span></td></tr>
+<tr data-cat="d10,inaug"><td><b>Day 10</b></td><td style="white-space:nowrap;">S30 · 14:00–15:30</td><td>Valedictory Address, Best Field Report Recognition & ICSSR Certificate Distribution</td><td>Chief Guest, Principal & Director</td><td><span class="pill">Valedictory</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:12px;">*Tentative ICSSR-compliant 30-session framework. Final speaker names and exact calendar dates will be locked upon ICSSR approval.</p>
+    </div>
+  </section>
+
+  <section class="band panel-band">
+    <div class="wrap two">
+      <div class="card lift rv">
+        <h3>Hands-On Software &amp; Lab Stack</h3>
+        <ul>
+          <li><strong>QGIS (LTR):</strong> Projections, vector/raster spatial layers, choropleth regional mapping, GPS fieldwork plotting &amp; print layouts.</li>
+          <li><strong>SPSS &amp; Jamovi:</strong> Descriptive diagnostics, t-test, ANOVA, Chi-square, multiple/logistic regression, PCA &amp; Cronbach's Alpha.</li>
+          <li><strong>R &amp; RStudio:</strong> Reproducible scripts, data tidying, and publication-grade ggplot2 charts.</li>
+          <li><strong>KoboToolbox:</strong> Designing skip-logic mobile questionnaires for offline rural &amp; urban field surveys.</li>
+          <li><strong>NVivo / Taguette:</strong> Qualitative interview transcript coding, thematic trees, and mixed-methods triangulation.</li>
+          <li><strong>Zotero &amp; Bibliometrics:</strong> Automated APA/Chicago citations, Shodhganga, Scopus &amp; anti-plagiarism verification.</li>
+        </ul>
+      </div>
+      <div class="card lift rv">
+        <h3>Continuous Evaluation Rubric (100 Marks)</h3>
+        <div class="scroll" style="margin-top:12px;">
+          <table class="fee" style="min-width:100%;">
+            <thead><tr><th>Assessment Component</th><th class="num">Marks</th></tr></thead>
+            <tbody>
+              <tr><td><b>Attendance &amp; Class Engagement</b> (Min. 90% Mandatory)</td><td class="num">15</td></tr>
+              <tr><td><b>Daily Hands-On Lab Worksheets</b> (SPSS / R / QGIS / Zotero)</td><td class="num">25</td></tr>
+              <tr><td><b>Varanasi Fieldwork Survey &amp; Group Synthesis Report</b></td><td class="num">25</td></tr>
+              <tr><td><b>Individual Methodology Blueprint &amp; Presentation</b></td><td class="num">20</td></tr>
+              <tr><td><b>Pre- &amp; Post-Course Objective Competency Test</b></td><td class="num">15</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Global Oxford Blue Contact Footer -->
+  <footer class="band contact" id="contact">
+    <div class="wrap">
+      <div class="two">
+        <div class="rv">
+          <h2>Course Secretariat</h2>
+          <p style="color:#e3ebfb">For queries regarding scholar eligibility, online proposal submission, ICSSR TA/DA norms, accommodation, or resource person coordination, please contact:</p>
+          <div class="foot-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">Concept Note</a>
+            <a href="curriculum.html">10-Day Schedule</a>
+            <a href="experts.html">Resource Persons</a>
+            <a href="guidelines.html">ICSSR Guidelines</a>
+            <a href="submission.html">Submission Panel</a>
+            <a href="downloads.html">Downloads</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Venue &amp; Travel</a>
+          </div>
+        </div>
+        <div class="rv">
+          <p class="who">Dr. Uma Kant Singh</p>
+          <p style="color:#e3ebfb">Course Director, ICSSR-RMC · Assistant Professor &amp; Head, Department of Geography</p>
+          <ul class="vlist">
+            <li><b>Institution</b><span>Shri Baldev Post Graduate College, Baragaon, Varanasi – 221204 (U.P.)</span></li>
+            <li><b>Email</b><span><a href="mailto:rmc.geography@sbpgcollege.ac.in">rmc.geography@sbpgcollege.ac.in</a></span></li>
+            <li><b>Helpline</b><span><a href="tel:+91XXXXXXXXXX">+91-XXXXXXXXXX</a> (10:00 AM – 5:00 PM IST)</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot">
+        <img src="assets/img/college-logo.svg" alt="Shri Baldev P.G. College">
+        <p>ICSSR-Sponsored 10-Day Research Methodology Course (TCB – RMC) on &ldquo;Multidisciplinary Research Methodology in Social and Human Geography: Quantitative, Qualitative, and ICT Approaches to Human Resource, Holistic Growth, Climate Resilience, and Sustainable Regional Development&rdquo;. Organised by the Department of Geography, Shri Baldev Post Graduate College, Baragaon, Varanasi (U.P.), sponsored by the Indian Council of Social Science Research (ICSSR), New Delhi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="top-btn" id="topBtn" type="button" aria-label="Back to top">↑</button>
+  <script src="assets/js/main.js"></script>
+  
+</body>
+</html>

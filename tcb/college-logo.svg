@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1554c0"/>
+      <stop offset="100%" stop-color="#0b2a66"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="76" fill="#ffffff" stroke="#1554c0" stroke-width="5"/>
+  <circle cx="80" cy="80" r="65" fill="none" stroke="#c98a00" stroke-width="2.5"/>
+  <circle cx="80" cy="80" r="46" fill="url(#cg)"/>
+  <text x="80" y="76" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#ffffff">SBPG</text>
+  <text x="80" y="96" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" fill="#ffd27a">VARANASI</text>
+  <text x="80" y="138" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="9.5" fill="#1554c0">ESTD. BARAGAON</text>
+  <text x="80" y="29" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="9.5" fill="#1554c0">DEPT. OF GEOGRAPHY</text>
+</svg>

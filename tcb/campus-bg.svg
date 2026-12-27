@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe0ff"/>
+      <stop offset="100%" stop-color="#eef3fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="420" fill="url(#sky)"/>
+  <g fill="#1554c0" opacity="0.22">
+    <rect x="240" y="170" width="960" height="190" rx="6"/>
+    <polygon points="720,70 540,170 900,170"/>
+    <rect x="650" y="120" width="140" height="50"/>
+    <g fill="#ffffff" opacity="0.65">
+      <rect x="300" y="210" width="44" height="70" rx="4"/>
+      <rect x="380" y="210" width="44" height="70" rx="4"/>
+      <rect x="460" y="210" width="44" height="70" rx="4"/>
+      <rect x="540" y="210" width="44" height="70" rx="4"/>
+      <rect x="856" y="210" width="44" height="70" rx="4"/>
+      <rect x="936" y="210" width="44" height="70" rx="4"/>
+      <rect x="1016" y="210" width="44" height="70" rx="4"/>
+      <rect x="1096" y="210" width="44" height="70" rx="4"/>
+      <path d="M675 360 V235 A45 45 0 0 1 765 235 V360 Z"/>
+    </g>
+  </g>
+  <path d="M0 360 Q 360 330 720 355 T 1440 345 V420 H0 Z" fill="#1554c0" opacity="0.16"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <circle cx="80" cy="80" r="76" fill="#ffffff" stroke="#c98a00" stroke-width="5"/>
+  <circle cx="80" cy="80" r="65" fill="none" stroke="#1554c0" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="80" y="54" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="11" fill="#b3261e">SPONSORED BY</text>
+  <text x="80" y="88" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="30" fill="#1554c0">ICSSR</text>
+  <text x="80" y="108" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10.5" fill="#0d1530">NEW DELHI</text>
+  <text x="80" y="126" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="9.5" fill="#c98a00">TCB · RMC SCHEME</text>
+</svg>
