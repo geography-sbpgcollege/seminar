@@ -1,25 +1,26 @@
-# ICSSR-Sponsored Research Methodology Course (RMC) — PRSU RT-AIDSIA 2027 Themed Multi-Page Portal
+# ICSSR-Sponsored Ten-Day Research Methodology Course (02–12 August 2027) — Official Portal
 
-**Official Course Title (Legally Retained):**  
+**Course Title:**  
 Multidisciplinary Research Methodology in Social and Human Geography: Quantitative, Qualitative, and ICT Approaches to Human Resource, Holistic Growth, Climate Resilience, and Sustainable Regional Development
 
 **Host Institution:** Department of Geography, Shri Baldev Post Graduate College, Baragaon, Varanasi – 221204 (U.P.)  
-**Course Director:** Dr. Uma Kant Singh (Assistant Professor & Head, Department of Geography)
+(Affiliated to MGKVP Varanasi · UGC 2(f) & 12(B) · UGC College with Potential for Excellence · NAAC Grade 'B' · ISRO-IIRS Nodal Centre)  
+**Patron:** Prof. Anand Prakash (Principal)  
+**Course Director:** Dr. Uma Kant Singh (Senior Assistant Professor & Head, Dept. of Geography)  
+**Co-Course Director:** Prof. Arun Kumar  
+**Dates:** 02 August 2027 to 12 August 2027 (10 Full Working Days · 30 Sessions · Sun 08 Aug Rest Day)
 
 ---
 
-## Visual System Replicated from RT-AIDSIA 2027
-- **Exact Colour Tokens (`light-dark()`):** Crisp white (`#ffffff`) & midnight navy (`#070f26`) surfaces, Oxford Royal Blue (`#1554c0` / `#0f2f6b`) bands, ice-blue (`#eef3fc` / `#0e1a3a`) cards, and gold (`#f5b800` / `#ffd27a`) accents.
-- **Exact Typography:** `Red Hat Display`, `Red Hat Text`, and `Noto Serif`.
-- **Signature Interactive Components:**
-  - Sticky Oxford Blue navbar with sliding glass hover pill (`.hl`), scroll progress bar, and persistent Light/Dark mode toggle.
-  - White Hero with faded campus backdrop, frosted circular College & ICSSR emblems, animated sweeping-gradient `h1` with growing underline, gleaming `ICSSR-RMC 2026–27` pill, calendar-leaf cards, bouncing venue pin, and live countdown.
-  - **Interactive 3D Rotating Sphere ("Methodology Across Regional & Human Geography")** with live SVG bezier wires and golden flowing particles linking *Quantitative Methods / Qualitative Inquiry / ICT & Geospatial GIS / Indian Knowledge Systems* to *Human Resource / Holistic Growth / Climate Resilience / Sustainable Regional Dev.*
-  - Signature double Royal Blue SVG wave transitioning into the blinking-dot Notice band.
-  - Staggered scroll-reveal animations (`.rv`), animated count-up statistics, diamond-bullet lists, one-click Copy buttons, and floating Back-to-Top button.
+## One-Step Google Form Activation
+Open `assets/js/main.js` and replace line 6:
+```js
+const GOOGLE_FORM_URL = "https://forms.gle/YOUR-LIVE-FORM-ID";
+```
+Updating this single line automatically wires up:
+- The **Huge Google Form Registration Button** right below the title on `index.html`
+- The **Giant Google Form Registration Portal** (in place of the old registration form) on `submission.html`
+- Every `Open Google Form` CTA across all 9 pages.
 
-## Included Files (9 Full HTML Pages + Shared CSS/JS + SVG Assets + Apps Script)
-- `index.html`, `about.html`, `curriculum.html`, `experts.html`, `guidelines.html`, `submission.html`, `downloads.html`, `gallery.html`, `contact.html`
-- `assets/css/style.css`, `assets/js/main.js`, `assets/js/sphere.js`
-- `assets/img/` (`college-logo.svg`, `icssr-badge.svg`, `rmc-icon.svg`, `campus-bg.svg`) — swap with your official PNG/JPG photos anytime!
-- `backend/Code.gs` — Google Apps Script for Sheets + Drive PDF Upload + Auto-Confirmation Email
+## Swapping Official Photos & Logos
+Drop your real files into `assets/img/` (replacing `college-logo.svg`, `icssr-badge.svg`, `campus-bg.svg`, and the sample gallery photos in `gallery.html` plus your Google Form QR image on `submission.html`).

@@ -1,18 +1,35 @@
 /* ==========================================================================
-   ICSSR-RMC Portal — Shared Scripts (RT-AIDSIA 2027 Engine + Portal Tools)
+   ICSSR-RMC 2027 Portal — Central Config & Interactive Scripts
    ========================================================================== */
 
-// 1. Set your Google Apps Script Web App URL (or PHP endpoint) for live submissions:
-const SUBMISSION_ENDPOINT_URL = "";
-// 2. Set target Course Start & End dates (Year, MonthIndex 0-11, Day):
-const COURSE_START = new Date(2027, 1, 15, 9, 30, 0);
-const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
+// >>> PASTE YOUR OFFICIAL GOOGLE FORM LINK ONCE HERE — UPDATES ALL BUTTONS AUTOMATICALLY <<<
+const GOOGLE_FORM_URL = "https://forms.gle/REPLACE-WITH-YOUR-GOOGLE-FORM-LINK";
+
+// Official Tentative Course Dates: 02 August 2027 to 12 August 2027
+// (Note: JavaScript Month Index 7 = August)
+const COURSE_START = new Date(2027, 7, 2, 9, 0, 0);
+const COURSE_END   = new Date(2027, 7, 12, 17, 30, 0);
 
 (function () {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const root = document.documentElement;
 
-  /* --- Theme Toggle (Light / Dark synced with localStorage & .dk class) --- */
+  /* --- Sync All Google Form Buttons Across Every Page --- */
+  document.querySelectorAll("[data-gform-link]").forEach(el => {
+    el.setAttribute("href", GOOGLE_FORM_URL);
+    if (/^https?:/.test(GOOGLE_FORM_URL)) {
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    }
+    el.addEventListener("click", e => {
+      if (GOOGLE_FORM_URL.includes("REPLACE-WITH-YOUR-GOOGLE-FORM-LINK")) {
+        e.preventDefault();
+        alert("Google Form link placeholder! Open assets/js/main.js and replace GOOGLE_FORM_URL on line 6 with your live https://forms.gle/... URL to activate every registration button across the website.");
+      }
+    });
+  });
+
+  /* --- Theme Toggle (Light / Dark) --- */
   const tgl = document.getElementById("tgl");
   const tglt = document.getElementById("tglt");
   const isDark = () =>
@@ -36,7 +53,7 @@ const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncT);
   syncT();
 
-  /* --- Navbar: Active Page, Sliding Hover Pill (.hl), Progress Bar, Back-to-Top --- */
+  /* --- Navbar Active Page, Sliding Pill (.hl), Scroll Progress & Top Button --- */
   const nav = document.getElementById("nav");
   const prog = document.getElementById("prog");
   const topBtn = document.getElementById("topBtn");
@@ -77,7 +94,7 @@ const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
     topBtn.addEventListener("click", () => scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }));
   }
 
-  /* --- Countdown Timer (Home Hero) --- */
+  /* --- Live Countdown to 02 August 2027 --- */
   const cD = document.getElementById("cD");
   if (cD) {
     const cH = document.getElementById("cH"),
@@ -107,17 +124,17 @@ const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
     tick();
   }
 
-  /* --- Staggered Reveal on Scroll & Animated Count-Up Numbers --- */
+  /* --- Staggered Reveal on Scroll & Count-Up Stats --- */
   const rvs = [...document.querySelectorAll(".rv")];
   const countUp = el => {
     const to = parseFloat(el.dataset.to);
     const dp = +(el.dataset.dp || 0);
-    const suffix = el.dataset.suf || "";
+    const suf = el.dataset.suf || "";
     const t0 = performance.now(), dur = 1300;
     const step = t => {
       const k = Math.min(1, (t - t0) / dur);
       const e = 1 - Math.pow(1 - k, 3);
-      el.textContent = (to * e).toFixed(dp) + suffix;
+      el.textContent = (to * e).toFixed(dp) + suf;
       if (k < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
@@ -158,7 +175,7 @@ const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
     } catch (_) { done("Copy failed"); }
   });
 
-  /* --- Filter Pills (Curriculum, Experts, Gallery) --- */
+  /* --- Filter Pills --- */
   document.querySelectorAll("[data-filter-group]").forEach(bar => {
     const selector = bar.getAttribute("data-filter-group");
     const items = [...document.querySelectorAll(selector)];
@@ -207,120 +224,6 @@ const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
     });
   }
 
-  /* --- Online Submission Form + Live Word Count + Printable Receipt --- */
-  const appForm = document.getElementById("rmcAppForm");
-  if (appForm) {
-    const sop = document.getElementById("sop");
-    const wc = document.getElementById("sopWords");
-    if (sop && wc) {
-      sop.addEventListener("input", () => {
-        const n = sop.value.trim() ? sop.value.trim().split(/\s+/).length : 0;
-        wc.textContent = `${n} / 400 words`;
-      });
-    }
-    const status = document.getElementById("appMsg");
-    const receipt = document.getElementById("receiptCard");
-    const submitBtn = document.getElementById("appSubmit");
-
-    const fileToB64 = file => new Promise((res, rej) => {
-      const r = new FileReader();
-      r.onload = () => res(r.result.split(",")[1]);
-      r.onerror = rej;
-      r.readAsDataURL(file);
-    });
-
-    appForm.addEventListener("submit", async e => {
-      e.preventDefault();
-      status.className = "msg";
-      if (!appForm.checkValidity()) {
-        status.classList.add("err");
-        status.textContent = "Please complete all mandatory (*) fields, attach your merged PDF, and check the attendance declaration.";
-        return;
-      }
-      const file = document.getElementById("docPdf")?.files?.[0];
-      if (file && file.size > 5 * 1024 * 1024) {
-        status.classList.add("err");
-        status.textContent = "Merged PDF exceeds 5 MB. Please compress your file and try again.";
-        return;
-      }
-      const refId = `RMC-SBPG-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;
-      const obj = Object.fromEntries(new FormData(appForm).entries());
-      obj.referenceId = refId;
-      obj.submittedAt = new Date().toLocaleString("en-IN");
-
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Submitting...";
-      try {
-        if (SUBMISSION_ENDPOINT_URL) {
-          const pdfBase64 = file ? await fileToB64(file) : "";
-          const resp = await fetch(SUBMISSION_ENDPOINT_URL, {
-            method: "POST",
-            headers: { "Content-Type": "text/plain;charset=utf-8" },
-            body: JSON.stringify({ ...obj, fileName: file ? file.name : "", pdfBase64 })
-          });
-          if (!resp.ok) throw new Error("Server error");
-        }
-        const db = JSON.parse(localStorage.getItem("rmc_sbpg_apps") || "{}");
-        db[refId] = {
-          name: obj.fullName,
-          quota: obj.quota,
-          institution: obj.institution,
-          status: "Received — Under Screening Committee Review",
-          submittedAt: obj.submittedAt
-        };
-        localStorage.setItem("rmc_sbpg_apps", JSON.stringify(db));
-
-        status.classList.add("ok");
-        status.textContent = `Application submitted successfully! Reference ID: ${refId}`;
-        if (receipt) {
-          receipt.style.display = "block";
-          document.getElementById("rcRef").textContent = refId;
-          document.getElementById("rcName").textContent = obj.fullName;
-          document.getElementById("rcEmail").textContent = obj.email;
-          document.getElementById("rcQuota").textContent = obj.quota;
-          document.getElementById("rcInst").textContent = obj.institution;
-          document.getElementById("rcTime").textContent = obj.submittedAt;
-          receipt.scrollIntoView({ behavior: "smooth" });
-        }
-        appForm.reset();
-        if (wc) wc.textContent = "0 / 400 words";
-      } catch (err) {
-        status.classList.add("err");
-        status.textContent = "Submission could not reach the live backend. Please check SUBMISSION_ENDPOINT_URL or contact the Course Secretariat.";
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Submit Official Application →";
-      }
-    });
-  }
-
-  /* --- Application Status Lookup --- */
-  const trackBtn = document.getElementById("trackBtn");
-  if (trackBtn) {
-    trackBtn.addEventListener("click", () => {
-      const id = (document.getElementById("trackInput")?.value || "").trim().toUpperCase();
-      const out = document.getElementById("trackMsg");
-      out.className = "msg";
-      if (!id) {
-        out.classList.add("err");
-        out.textContent = "Enter a valid Reference ID (e.g., RMC-SBPG-2026-DEMO01).";
-        return;
-      }
-      const db = JSON.parse(localStorage.getItem("rmc_sbpg_apps") || "{}");
-      if (db[id]) {
-        const a = db[id];
-        out.classList.add("inf");
-        out.innerHTML = `<strong>${id}</strong> · ${a.name} (${a.quota}, ${a.institution})<br>Status: <strong>${a.status}</strong> · Submitted: ${a.submittedAt}`;
-      } else if (id === "RMC-SBPG-2026-DEMO01") {
-        out.classList.add("ok");
-        out.innerHTML = `<strong>RMC-SBPG-2026-DEMO01</strong> · Demo Scholar (Outside-State Quota)<br>Status: <strong>Provisionally Shortlisted by Screening Committee</strong>`;
-      } else {
-        out.classList.add("err");
-        out.textContent = "No matching record found in browser storage. Connect your Google Sheet endpoint for live server tracking.";
-      }
-    });
-  }
-
   /* --- Forwarding Letter Generator (Downloads Page) --- */
   const flBtn = document.getElementById("genFlBtn");
   if (flBtn) {
@@ -335,14 +238,14 @@ const COURSE_END   = new Date(2027, 1, 26, 17, 0, 0);
     });
   }
 
-  /* --- Contact Form --- */
+  /* --- Contact Inquiry Form --- */
   const cForm = document.getElementById("contactForm");
   if (cForm) {
     cForm.addEventListener("submit", e => {
       e.preventDefault();
       const box = document.getElementById("cMsgBox");
       box.className = "msg ok";
-      box.textContent = "Your inquiry has been logged for Dr. Uma Kant Singh's Course Secretariat. Expect a response within 24–48 working hours.";
+      box.textContent = "Your inquiry has been prepared. For immediate assistance, email druksingh.geo@sbpgcollege.ac.in or call +91 79850 63863 / +91 94519 39372.";
       cForm.reset();
     });
   }
